@@ -1,251 +1,574 @@
-export default function WasimTheCoachWebsite() {
-  return (
-    <div className="min-h-screen bg-gradient-to-b from-[#06142e] via-[#0d1b3d] to-black text-white font-sans">
-      {/* Floating Buttons */}
-      <div className="fixed bottom-6 right-4 flex flex-col gap-3 z-50">
-        <a
-          href="https://wa.me/918269515947"
-          className="bg-green-500 hover:scale-110 transition px-4 py-3 rounded-full shadow-2xl"
-        >
-          WhatsApp
-        </a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wasim The Coach</title>
 
-        <a
-          href="tel:+918269515947"
-          className="bg-yellow-400 text-black hover:scale-110 transition px-4 py-3 rounded-full shadow-2xl"
-        >
-          Call Now
-        </a>
-      </div>
+<style>
 
-      {/* Navbar */}
-      <header className="sticky top-0 z-40 backdrop-blur-md bg-black/40 border-b border-white/10">
-        <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
-          <div>
-            <h1 className="text-3xl font-bold text-yellow-400">Wasim The Coach</h1>
-            <p className="text-sm text-gray-300">Learn • Grow • Succeed</p>
-          </div>
-
-          <nav className="hidden md:flex gap-8 text-lg">
-            <a href="#home" className="hover:text-yellow-300">Home</a>
-            <a href="#courses" className="hover:text-yellow-300">Courses</a>
-            <a href="#about" className="hover:text-yellow-300">About</a>
-            <a href="#gallery" className="hover:text-yellow-300">Gallery</a>
-            <a href="#contact" className="hover:text-yellow-300">Contact</a>
-          </nav>
-        </div>
-      </header>
-
-      {/* Hero Section */}
-      <section id="home" className="relative overflow-hidden py-28 px-6 text-center">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,215,0,0.15),transparent_40%)]"></div>
-
-        <div className="relative z-10 max-w-5xl mx-auto">
-          <div className="inline-block bg-yellow-400 text-black px-5 py-2 rounded-full font-semibold mb-6 animate-pulse">
-            Admissions Open 2026-27
-          </div>
-
-          <h2 className="text-5xl md:text-7xl font-extrabold leading-tight mb-8">
-            Welcome To <span className="text-yellow-400">Wasim The Coach</span>
-          </h2>
-
-          <p className="text-xl md:text-2xl text-gray-300 leading-10 mb-10">
-            “Aapke man me rache sapno ko hum denge akaar,<br />
-            Milkar karenge sakaar.<br />
-            Join kar lo Wasim The Coach,<br />
-            Mat karo itna vichaar.”
-          </p>
-
-          <div className="flex flex-wrap justify-center gap-5">
-            <a
-              href="https://youtube.com/@wasimthecoach"
-              className="bg-red-600 hover:scale-105 transition px-8 py-4 rounded-2xl text-xl font-bold shadow-2xl"
-            >
-              Subscribe on YouTube
-            </a>
-
-            <a
-              href="https://wa.me/918269515947"
-              className="bg-green-500 hover:scale-105 transition px-8 py-4 rounded-2xl text-xl font-bold shadow-2xl"
-            >
-              Join WhatsApp
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Live Banner */}
-      <section className="bg-yellow-400 text-black py-4 overflow-hidden whitespace-nowrap font-bold text-xl">
-        <div className="animate-pulse text-center">
-          🔴 Daily Live Classes • Physics • English • Defense Preparation • Join Now • Limited Seats Available 🔥
-        </div>
-      </section>
-
-      {/* Courses */}
-      <section id="courses" className="py-24 px-6 max-w-7xl mx-auto">
-        <h2 className="text-5xl font-bold text-center mb-16 text-yellow-400">
-          Our Courses
-        </h2>
-
-        <div className="grid md:grid-cols-3 gap-10">
-          <div className="bg-white/10 backdrop-blur-lg border border-white/10 rounded-3xl p-8 shadow-2xl hover:scale-105 transition">
-            <h3 className="text-3xl font-bold mb-5 text-yellow-300">12th Physics</h3>
-            <p className="text-gray-300 text-lg leading-8">
-              Complete MP Board Physics preparation with live classes, notes, MCQ practice and test series.
-            </p>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-lg border border-white/10 rounded-3xl p-8 shadow-2xl hover:scale-105 transition">
-            <h3 className="text-3xl font-bold mb-5 text-yellow-300">English Classes</h3>
-            <p className="text-gray-300 text-lg leading-8">
-              Grammar, spoken English and competitive exam preparation with easy learning methods.
-            </p>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-lg border border-white/10 rounded-3xl p-8 shadow-2xl hover:scale-105 transition">
-            <h3 className="text-3xl font-bold mb-5 text-yellow-300">Defense Preparation</h3>
-            <p className="text-gray-300 text-lg leading-8">
-              NDA, Army, Airforce and defense exam preparation with guidance and motivation.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Batch Timing */}
-      <section className="py-20 px-6 bg-black/30">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-5xl font-bold text-yellow-400 mb-12">Batch Timing</h2>
-
-          <div className="grid md:grid-cols-2 gap-10">
-            <div className="bg-blue-900/50 rounded-3xl p-10 border border-white/10 shadow-xl">
-              <h3 className="text-3xl font-bold mb-4">Morning Batch</h3>
-              <p className="text-2xl text-yellow-300">7:00 AM – 9:00 AM</p>
-            </div>
-
-            <div className="bg-blue-900/50 rounded-3xl p-10 border border-white/10 shadow-xl">
-              <h3 className="text-3xl font-bold mb-4">Evening Batch</h3>
-              <p className="text-2xl text-yellow-300">4:00 PM – 7:00 PM</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Building */}
-      <section className="py-24 px-6 max-w-7xl mx-auto">
-        <h2 className="text-5xl font-bold text-center text-yellow-400 mb-16">
-          Why Students Trust Us
-        </h2>
-
-        <div className="grid md:grid-cols-4 gap-8 text-center">
-          <div className="bg-white/10 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-5xl font-bold text-yellow-300">5000+</h3>
-            <p className="mt-4 text-lg">Students Connected</p>
-          </div>
-
-          <div className="bg-white/10 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-5xl font-bold text-yellow-300">95%</h3>
-            <p className="mt-4 text-lg">Result Success</p>
-          </div>
-
-          <div className="bg-white/10 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-5xl font-bold text-yellow-300">Daily</h3>
-            <p className="mt-4 text-lg">Live Classes</p>
-          </div>
-
-          <div className="bg-white/10 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-5xl font-bold text-yellow-300">24×7</h3>
-            <p className="mt-4 text-lg">Student Support</p>
-          </div>
-        </div>
-      </section>
-
-      {/* Social Media */}
-      <section className="py-24 px-6 bg-black/30">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-5xl font-bold text-yellow-400 mb-12">
-            Connect With Us
-          </h2>
-
-          <div className="flex flex-wrap justify-center gap-6 text-xl">
-            <a href="https://youtube.com/@wasimthecoach" className="bg-red-600 px-8 py-4 rounded-2xl hover:scale-105 transition shadow-xl">
-              YouTube
-            </a>
-
-            <a href="https://www.instagram.com/wasim.the.coach" className="bg-pink-600 px-8 py-4 rounded-2xl hover:scale-105 transition shadow-xl">
-              Instagram
-            </a>
-
-            <a href="https://t.me/wasimthecoach_official" className="bg-sky-500 px-8 py-4 rounded-2xl hover:scale-105 transition shadow-xl">
-              Telegram
-            </a>
-
-            <a href="https://www.facebook.com/share/1CopH3KbQA/" className="bg-blue-600 px-8 py-4 rounded-2xl hover:scale-105 transition shadow-xl">
-              Facebook
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Admission Form */}
-      <section className="py-24 px-6 max-w-5xl mx-auto">
-        <div className="bg-white/10 backdrop-blur-lg border border-white/10 rounded-[40px] p-10 shadow-2xl">
-          <h2 className="text-5xl font-bold text-center text-yellow-400 mb-12">
-            Admission Form
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            <input type="text" placeholder="Student Name" className="p-4 rounded-2xl bg-black/40 border border-white/20" />
-            <input type="text" placeholder="Mobile Number" className="p-4 rounded-2xl bg-black/40 border border-white/20" />
-            <input type="text" placeholder="Class" className="p-4 rounded-2xl bg-black/40 border border-white/20" />
-            <input type="text" placeholder="Course" className="p-4 rounded-2xl bg-black/40 border border-white/20" />
-          </div>
-
-          <textarea
-            placeholder="Message"
-            className="w-full mt-6 p-4 rounded-2xl bg-black/40 border border-white/20 h-40"
-          ></textarea>
-
-          <button className="mt-8 w-full bg-yellow-400 text-black text-xl font-bold py-4 rounded-2xl hover:scale-[1.02] transition shadow-xl">
-            Submit Admission Form
-          </button>
-        </div>
-      </section>
-
-      {/* Contact */}
-      <section id="contact" className="py-24 px-6 bg-black/30">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-5xl font-bold text-yellow-400 mb-8">
-              Contact Us
-            </h2>
-
-            <div className="space-y-5 text-xl text-gray-300">
-              <p>📞 +91 8269515947</p>
-              <p>📍 Coaching Location Available on Google Maps</p>
-              <p>📚 Online + Offline Classes Available</p>
-              <p>🎥 Daily YouTube Live Sessions</p>
-            </div>
-          </div>
-
-          <div className="bg-white/10 rounded-3xl p-10 shadow-xl text-center border border-white/10">
-            <h3 className="text-3xl font-bold mb-5 text-yellow-300">Scan & Join</h3>
-            <div className="bg-white w-52 h-52 mx-auto rounded-2xl flex items-center justify-center text-black font-bold">
-              QR CODE
-            </div>
-            <p className="mt-6 text-gray-300">
-              Scan to Join WhatsApp / Telegram / YouTube
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="border-t border-white/10 py-10 text-center text-gray-400">
-        <h3 className="text-2xl font-bold text-yellow-400 mb-3">Wasim The Coach</h3>
-        <p>Empowering Students Through Smart Learning & Motivation 🚀</p>
-        <p className="mt-4">© 2026 Wasim The Coach. All Rights Reserved.</p>
-      </footer>
-    </div>
-  );
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:sans-serif;
 }
 
+body{
+background:#06142e;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#041020;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:gold;
+font-size:32px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+/* Hero */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(to bottom,#06142e,#0b2247);
+}
+
+.hero h2{
+font-size:60px;
+color:gold;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+line-height:40px;
+max-width:900px;
+margin:auto;
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:15px;
+font-size:20px;
+cursor:pointer;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.youtube{
+background:red;
+color:white;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+.telegram{
+background:#229ED9;
+color:white;
+}
+
+/* Banner */
+
+.banner{
+background:gold;
+color:black;
+padding:15px;
+font-weight:bold;
+text-align:center;
+font-size:20px;
+}
+
+/* Sections */
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+color:gold;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#0d1f3d;
+padding:30px;
+border-radius:25px;
+transition:.3s;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:gold;
+margin-bottom:20px;
+font-size:28px;
+}
+
+/* Timing */
+
+.timing{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.time-box{
+background:#10264d;
+padding:40px;
+border-radius:25px;
+width:300px;
+text-align:center;
+}
+
+.time-box h3{
+font-size:30px;
+margin-bottom:20px;
+color:gold;
+}
+
+/* Trust */
+
+.trust{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.trust-box{
+background:#10264d;
+padding:35px;
+border-radius:25px;
+}
+
+.trust-box h2{
+font-size:50px;
+color:gold;
+}
+
+/* Social */
+
+.social{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.social a{
+padding:18px 35px;
+border-radius:15px;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+color:white;
+}
+
+.instagram{background:#E1306C;}
+.facebook{background:#1877F2;}
+
+/* Form */
+
+form{
+display:flex;
+flex-direction:column;
+gap:20px;
+max-width:700px;
+margin:auto;
+}
+
+input,textarea{
+padding:18px;
+border:none;
+border-radius:15px;
+font-size:18px;
+}
+
+textarea{
+height:150px;
+}
+
+.submit{
+background:gold;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* Floating Buttons */
+
+.float{
+position:fixed;
+right:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+z-index:999;
+}
+
+.float a{
+text-decoration:none;
+padding:15px 20px;
+border-radius:50px;
+font-weight:bold;
+color:white;
+}
+
+.float-whatsapp{
+background:#25D366;
+bottom:100px;
+position:fixed;
+}
+
+.float-call{
+background:gold;
+color:black !important;
+bottom:30px;
+position:fixed;
+}
+
+/* Footer */
+
+footer{
+background:#041020;
+padding:40px;
+text-align:center;
+margin-top:50px;
+}
+
+footer h2{
+color:gold;
+margin-bottom:10px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h2{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+line-height:32px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Buttons -->
+
+<div class="float">
+<a class="float-whatsapp" href="https://wa.me/918269515947">WhatsApp</a>
+
+<a class="float-call" href="tel:+918269515947">Call Now</a>
+</div>
+
+<!-- Navbar -->
+
+<nav>
+
+<h1>Wasim The Coach</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#timing">Timing</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<div class="hero">
+
+<h2>Welcome To Wasim The Coach 🚀</h2>
+
+<p>
+Aapke man me rache sapno ko hum denge akaar,<br>
+Milkar karenge sakaar.<br>
+Join kar lo Wasim The Coach,<br>
+Mat karo itna vichaar.
+</p>
+
+<div class="buttons">
+
+<a class="btn youtube"
+href="https://youtube.com/@wasimthecoach">
+Subscribe YouTube
+</a>
+
+<a class="btn whatsapp"
+href="https://wa.me/918269515947">
+Join WhatsApp
+</a>
+
+<a class="btn telegram"
+href="https://t.me/wasimthecoach_official">
+Join Telegram
+</a>
+
+</div>
+
+</div>
+
+<!-- Banner -->
+
+<div class="banner">
+🔥 Admissions Open 2026-27 • Daily Live Classes • Physics • English • Defense Preparation 🔥
+</div>
+
+<!-- Courses -->
+
+<section id="courses">
+
+<h2 class="title">Our Courses</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>12th Physics</h3>
+<p>
+Complete MP Board Physics preparation with notes, MCQs and live classes.
+</p>
+</div>
+
+<div class="card">
+<h3>English Classes</h3>
+<p>
+Grammar, spoken English and competitive exam preparation.
+</p>
+</div>
+
+<div class="card">
+<h3>Defense Preparation</h3>
+<p>
+NDA, Army, Airforce and defense exam preparation guidance.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Timing -->
+
+<section id="timing">
+
+<h2 class="title">Batch Timing</h2>
+
+<div class="timing">
+
+<div class="time-box">
+<h3>Morning Batch</h3>
+<p>7:00 AM – 9:00 AM</p>
+</div>
+
+<div class="time-box">
+<h3>Evening Batch</h3>
+<p>4:00 PM – 7:00 PM</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Trust -->
+
+<section>
+
+<h2 class="title">Why Students Trust Us</h2>
+
+<div class="trust">
+
+<div class="trust-box">
+<h2>5000+</h2>
+<p>Students Connected</p>
+</div>
+
+<div class="trust-box">
+<h2>95%</h2>
+<p>Result Success</p>
+</div>
+
+<div class="trust-box">
+<h2>Daily</h2>
+<p>Live Classes</p>
+</div>
+
+<div class="trust-box">
+<h2>24×7</h2>
+<p>Student Support</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Social -->
+
+<section>
+
+<h2 class="title">Connect With Us</h2>
+
+<div class="social">
+
+<a class="youtube"
+href="https://youtube.com/@wasimthecoach">
+YouTube
+</a>
+
+<a class="instagram"
+href="https://www.instagram.com/wasim.the.coach">
+Instagram
+</a>
+
+<a class="facebook"
+href="https://www.facebook.com/share/1CopH3KbQA/">
+Facebook
+</a>
+
+<a class="telegram"
+href="https://t.me/wasimthecoach_official">
+Telegram
+</a>
+
+</div>
+
+</section>
+
+<!-- Admission Form -->
+
+<section>
+
+<h2 class="title">Admission Form</h2>
+
+<form>
+
+<input type="text" placeholder="Student Name">
+
+<input type="number" placeholder="Mobile Number">
+
+<input type="text" placeholder="Class">
+
+<textarea placeholder="Message"></textarea>
+
+<input class="submit" type="submit" value="Submit Admission">
+
+</form>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Call Us</h3>
+<p>+91 8269515947</p>
+</div>
+
+<div class="card">
+<h3>Online Classes</h3>
+<p>Daily YouTube Live Classes Available</p>
+</div>
+
+<div class="card">
+<h3>Location</h3>
+<p>Available on Google Maps</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>Wasim The Coach</h2>
+
+<p>
+Empowering Students Through Smart Learning & Motivation 🚀
+</p>
+
+</footer>
+
+</body>
+</html>
